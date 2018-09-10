@@ -10,3 +10,4 @@
 var str = "Hello, iOS World"
 
 print(str)`
+> he
