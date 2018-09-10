@@ -5,10 +5,10 @@
 * 점심먹기
 * 라떼마시기
 
-``
+```
 import UIKit
 
 var str = "Hello, iOS World"
 
 print(str)
-``
+```
